@@ -48,14 +48,7 @@ realtime-chat-app/
 
 ## Setup Instructions
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/<your-username>/realtime-chat-app.git
-cd realtime-chat-app
-```
-
-### 2. Set up the backend (server)
+### 1. Set up the backend (server)
 
 ```bash
 cd server
@@ -70,7 +63,7 @@ Server listening on port 5000
 
 > To run with auto-restart during development, use `npm run dev` instead (uses `nodemon`).
 
-### 3. Set up the frontend (client)
+### 2. Set up the frontend (client)
 
 Open a **new terminal window/tab**, then:
 
@@ -125,7 +118,3 @@ The server can be deployed to any Node hosting platform (Render, Railway, Heroku
 - Sending a message emits a `chatMessage` event; the server attaches the sender's username and timestamp and broadcasts it to all connected clients (including the sender), keeping message order consistent.
 - Typing state is emitted on every keystroke (debounced) via a `typing` event, which the server relays to everyone except the sender.
 - On disconnect, the server removes the user and broadcasts a `userLeft` message plus the updated user list.
-
-## License
-
-This project is open source and free to use for learning/assignment purposes.
